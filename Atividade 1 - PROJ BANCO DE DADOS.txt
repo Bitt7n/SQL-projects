@@ -1,0 +1,36 @@
+SQL> CREATE TABLE CINEMA (
+  2      "Codigo do Cinema (CNPJ)" INTEGER PRIMARY KEY,
+  3      Nome_Fantasia VARCHAR(100),
+  4      Rua VARCHAR(100),
+  5      Bairro VARCHAR(100),
+  6      Cidade VARCHAR(100),
+  7      Estado VARCHAR(2),
+  8      Lotacao INTEGER
+  9  );
+
+
+
+Tabela criada.
+
+
+
+SQL> CREATE TABLE FILME (
+  2      "Codigo Filme" INTEGER PRIMARY KEY,
+  3      Titulo VARCHAR(100),
+  4      Genero VARCHAR(50),
+  5      Ano INTEGER,
+  6      Duracao INTEGER,  -- duração em minutos
+  7      Diretor VARCHAR(150),
+  8      "Faixa Etaria" INTEGER
+  9  );
+
+
+
+Tabela criada.
+
+
+
+
+NOTA: Tive que fazer diversas alterações do modelo original, pois o SQL Plus Oracle não comporta o modelo original solicitado pela atividade. Diversos colegas notaram
+o mesmo problema e, quando questionado ao mediador, tivemos somente respostas genéricas, sem uma ajuda efetiva. Mesmo assim, testei desta maneira e as tabelas ficaram
+iguais e funcionaram de mesmo modo.

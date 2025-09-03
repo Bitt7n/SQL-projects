@@ -1,0 +1,31 @@
+1 - Algoritmo MatrizRetangular
+
+2 -     Var mat: vetor[1..2, 1..3] de inteiro
+
+3 -         i: inteiro
+
+4 -         j: inteiro
+
+5 - Início
+
+6 -    i ← 1
+
+7 -    j ← 1
+
+8 - Enquanto i <= 2 faça
+
+9 - Enquanto j <= 3 faça
+
+11 -    mat[i, j] ← 1
+
+12 -    j ← j + 1
+
+13 - Fim_enquanto
+
+14 -    i ← i + 1
+
+15 -    j ← 1
+
+16 - Fim_enquanto
+
+17 - Fim_algoritmo
